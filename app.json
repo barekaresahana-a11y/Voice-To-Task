@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "VoiceToTask",
+    "slug": "voice-to-task-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#4F46E5"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourname.voicetotask",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "This app uses the microphone to capture your voice commands and turn them into tasks.",
+        "NSSpeechRecognitionUsageDescription": "This app uses speech recognition to convert your voice commands into text."
+      }
+    },
+    "android": {
+      "package": "com.yourname.voicetotask",
+      "permissions": ["RECORD_AUDIO"]
+    },
+    "plugins": [
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Allow VoiceToTask to use the microphone to capture your voice commands.",
+          "speechRecognitionPermission": "Allow VoiceToTask to use speech recognition to convert your voice into text.",
+          "androidSpeechServicePackages": ["com.google.android.googlequicksearchbox"]
+        }
+      ]
+    ]
+  }
+}
